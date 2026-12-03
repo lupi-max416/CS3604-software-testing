@@ -1,0 +1,33 @@
+{
+  "case": "13",
+  "round": "A",
+  "baseURL": "http://127.0.0.1:62868",
+  "browser": "158.0.8127.38",
+  "observed": {
+    "stock": "Available stock: 2",
+    "signedIn": {
+      "count": "Cart (2)",
+      "quantity": "2",
+      "product": "Hummingbird detail t-shirt\nSize: L\nColor: Black",
+      "subtotal": "$72.00",
+      "shipping": "$5.00",
+      "total": "$77.00"
+    },
+    "guest": {
+      "count": "Cart (1)",
+      "quantity": "1",
+      "product": "Hummingbird detail t-shirt\nSize: L\nColor: Black",
+      "subtotal": "$36.00",
+      "shipping": "$5.00",
+      "total": "$41.00"
+    },
+    "afterLogin": {
+      "count": "Cart (3)",
+      "quantity": "3",
+      "product": "Hummingbird detail t-shirt\nSize: L\nColor: Black",
+      "subtotal": "$108.00",
+      "shipping": "$5.00",
+      "total": "$113.00"
+    }
+  }
+}

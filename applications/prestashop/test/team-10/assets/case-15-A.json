@@ -1,0 +1,16 @@
+{
+  "case": "15",
+  "round": "A",
+  "baseURL": "http://127.0.0.1:62868",
+  "browser": "158.0.8127.38",
+  "observed": {
+    "source": "/account/wishlists/1",
+    "targetBefore": "/account/wishlists/4",
+    "targetAfter": "/account/wishlists/4",
+    "favoritesRemaining": 0,
+    "targetItemsBefore": [],
+    "targetItemsAfter": [
+      "Hummingbird wishlist t-shirt"
+    ]
+  }
+}

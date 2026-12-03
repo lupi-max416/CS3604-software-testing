@@ -1,0 +1,20 @@
+{
+  "case": "14",
+  "round": "B",
+  "baseURL": "http://127.0.0.1:60417",
+  "browser": "158.0.8127.38",
+  "observed": {
+    "first": {
+      "id": 1,
+      "alias": "Office",
+      "street": "1 Commerce Road"
+    },
+    "second": {
+      "id": 1,
+      "alias": "Office",
+      "street": "88 Market Street"
+    },
+    "officeCards": 1,
+    "visibleAfter": "Office\n\nStore User\n\n88 Market Street\n\n200000 Shanghai\n\nChina\n\n13800000020\n\nUpdate\nDelete"
+  }
+}

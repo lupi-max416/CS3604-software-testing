@@ -1,0 +1,20 @@
+{
+  "case": "12",
+  "round": "B",
+  "baseURL": "http://127.0.0.1:60417",
+  "browser": "158.0.8127.38",
+  "observed": {
+    "input": {
+      "value": "1.5",
+      "stepMismatch": true
+    },
+    "cart": {
+      "count": "Cart (1.5)",
+      "quantity": "1.5",
+      "product": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+      "subtotal": "$37.50",
+      "shipping": "$5.00",
+      "total": "$42.50"
+    }
+  }
+}
